@@ -29,7 +29,7 @@ React (telas)  →  API Java Spring Boot (regras e rotas)  →  MySQL (dados)
 
 ## 🛠️ Tecnologias
 
-- **Back-end:** Java 21, Spring Boot 4, Spring Web, Spring Data JPA, Maven
+- **Back-end:** Java 25 (LTS), Spring Boot 4, Spring Web, Spring Data JPA, Maven
 - **Banco de dados:** MySQL
 - **Front-end:** React + Vite *(em desenvolvimento)*
 - **Ferramentas:** IntelliJ IDEA, Postman, Git e GitHub
