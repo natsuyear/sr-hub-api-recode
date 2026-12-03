@@ -31,8 +31,8 @@ React (telas)  →  API Java Spring Boot (regras e rotas)  →  MySQL (dados)
 
 - **Back-end:** Java 25 (LTS), Spring Boot 4, Spring Web, Spring Data JPA, Maven
 - **Banco de dados:** MySQL
-- **Front-end:** React + Vite *(em desenvolvimento)*
-- **Ferramentas:** IntelliJ IDEA, Postman, Git e GitHub
+- **Front-end:** React 19 + Vite, React Router, Axios, Lucide (ícones)
+- **Ferramentas:** IntelliJ IDEA, VS Code, Postman, Figma, Git e GitHub
 
 ---
 
@@ -92,15 +92,38 @@ As mesmas 4 operações funcionam em `/cursos`, `/usuarias` e `/candidaturas`.
 
 ---
 
+## 💻 Front-end
+
+O front em React conversa com a API pelo Axios (`src/services/api.js`, endereço `http://localhost:8080`).
+
+| Página | Rota | O que faz |
+|---|---|---|
+| Início | `/` | Busca, atalhos com contagem real, vagas e cursos em destaque, como funciona |
+| Vagas | `/vagas` | Lista as vagas; no modo Empresa, cria, edita e apaga |
+| Cursos | `/cursos` | Lista os cursos com link e prazo de acesso; no modo Empresa, cria, edita e apaga |
+| Minhas candidaturas | `/candidaturas` | A candidata se candidata; a empresa muda o status |
+| Cadastro | `/usuarios` | Cadastro de usuárias; lista e edição só no modo Admin |
+| Sobre | `/sobre` | A história do projeto |
+
+**Modo de demonstração:** ainda não há login real. O seletor "Ver como" (Candidata, Empresa ou Admin) simula os perfis, e para apagar um registro o site pede a senha de demonstração `srhub123`. O login de verdade está nos próximos passos.
+
+---
+
 ## ▶️ Como rodar o projeto
 
-1. **Banco:** abra o MySQL Workbench e execute o arquivo `sr_hub.sql`.
+1. **Banco:** abra o MySQL Workbench e execute o arquivo `sr_hub.sql` (ele mesmo cria o banco `sr_hub`).
 2. **Senha do banco:** a senha não fica no código. No IntelliJ, vá em *Run > Edit Configurations* e crie a variável de ambiente:
    ```
    DB_PASSWORD=sua_senha_do_mysql
    ```
 3. **API:** abra a pasta `srhub-api` no IntelliJ e rode a classe `SrhubApiApplication`.
-4. **Teste:** acesse `http://localhost:8080/vagas` no navegador ou no Postman.
+4. **Teste a API:** acesse `http://localhost:8080/vagas` no navegador ou no Postman.
+5. **Front:** com a API rodando, abra um terminal na pasta `sr-hub-frontend` e rode:
+   ```
+   npm install
+   npm run dev
+   ```
+6. **Site:** acesse `http://localhost:5173`.
 
 > O CORS já está liberado para o React em `localhost:5173` e `localhost:3000`.
 
@@ -111,19 +134,26 @@ As mesmas 4 operações funcionam em `/cursos`, `/usuarias` e `/candidaturas`.
 ```
 sr-hub-api-recode/
 ├── sr_hub.sql                 # script do banco
-└── srhub-api/
-    └── src/main/java/br/com/srhub/srhub_api/
-        ├── config/            # CorsConfig
-        ├── controller/        # rotas da API
-        ├── model/             # Vaga, Curso, Usuaria, Candidatura
-        └── repository/        # acesso ao banco
+├── srhub-api/                 # API Java
+│   └── src/main/java/br/com/srhub/srhub_api/
+│       ├── config/            # CorsConfig
+│       ├── controller/        # rotas da API
+│       ├── model/             # Vaga, Curso, Usuaria, Candidatura
+│       └── repository/        # acesso ao banco
+└── sr-hub-frontend/           # site em React
+    └── src/
+        ├── assets/            # imagens e logo
+        ├── components/        # Navbar, Footer
+        ├── pages/             # Home, Vagas, Cursos, Candidaturas, Usuarias, Sobre
+        └── services/          # api.js (Axios)
 ```
 
 ---
 
 ## 🚀 Próximos passos
 
-- [ ] Front-end em React conectado à API
+- [x] Front-end em React conectado à API
+- [ ] Login real com perfis de candidata, empresa e admin
 - [ ] Pesquisa com mães para validar as necessidades
 - [ ] Portal de parceiros e curadoria com selo de verificação
 - [ ] Favoritos, alertas de novas vagas e adequação à LGPD
@@ -133,5 +163,5 @@ sr-hub-api-recode/
 ## 👩‍💻 Autora
 
 **Nathália Nishimuta**
-Product Designer e Desenvolvedora FullStack (em formação)
+Design Engineer (em formação)
 📧 nishimutanathalia@gmail.com
