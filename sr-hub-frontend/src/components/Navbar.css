@@ -1,0 +1,58 @@
+.navbar {
+  background-color: var(--creme);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px max(24px, calc((100% - 1100px) / 2));
+}
+
+.navbar-marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.navbar-marca img {
+  height: 40px;
+}
+
+.navbar-marca span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--navy);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul a {
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+.navbar ul a:hover {
+  color: var(--rubi);
+}
+
+.navbar ul a.active {
+  border-bottom: 3px solid var(--rubi);
+}
+
+.navbar-entrar {
+  background-color: var(--rubi);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 10px 26px;
+}

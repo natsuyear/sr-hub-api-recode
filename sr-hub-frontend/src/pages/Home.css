@@ -1,0 +1,382 @@
+#root > div.home {
+  max-width: none;
+  padding: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.faixa {
+  padding: 56px 0;
+}
+
+.faixa-creme {
+  background-color: var(--creme);
+}
+
+.faixa-branca {
+  background-color: white;
+}
+
+.hero-faixa {
+  background: linear-gradient(to bottom, var(--creme) 80%, white 80%);
+  padding-top: 16px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: end;
+  gap: 24px;
+}
+
+.hero-titulo {
+  font-size: 50px;
+  line-height: 1.1;
+  margin: 24px 0 12px;
+  white-space: nowrap;
+}
+
+.hero-texto {
+  font-size: 20px;
+  max-width: 470px;
+  margin: 0 0 20px;
+}
+
+.hero-imagem {
+  width: 100%;
+}
+
+.busca {
+  display: flex;
+  background-color: white;
+  border-radius: 999px;
+  padding: 6px;
+  margin: 0 0 14px;
+  box-shadow: 0 4px 16px rgba(20, 36, 74, 0.12);
+  max-width: 510px;
+}
+
+.busca input:not([type="checkbox"]) {
+  border: none;
+  font-size: 18px;
+  padding: 10px 16px;
+}
+
+.busca input:focus {
+  outline: none;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.chips .chip {
+  background-color: var(--areia);
+  color: var(--navy);
+  border: none;
+  font-weight: 500;
+  padding: 6px 14px;
+}
+
+.chips .chip.ativo {
+  background-color: var(--navy);
+  color: white;
+}
+
+.atalhos {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+}
+
+.atalho {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: white;
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 18px 24px;
+  min-width: 245px;
+  box-shadow: 0 6px 16px rgba(20, 36, 74, 0.2);
+}
+
+.atalho strong {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.atalho-safira {
+  background-color: var(--safira);
+}
+
+.atalho-rubi {
+  background-color: var(--rubi);
+}
+
+.faixa-branca .secao-titulo {
+  font-size: 28px;
+  margin: 8px 0 16px;
+}
+
+.selecionadas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-bottom: 24px;
+}
+
+.card-selecionada {
+  position: relative;
+  background-color: white;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 16px rgba(20, 36, 74, 0.12);
+}
+
+.card-link {
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.card-link h3 {
+  margin: 0 32px 4px 0;
+}
+
+.card-link p {
+  margin: 0 0 12px;
+}
+
+.coracao {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--safira);
+  cursor: pointer;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: var(--safira-claro);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 14px;
+}
+
+.tag:nth-child(2) {
+  background-color: var(--areia);
+}
+
+.tag:nth-child(3) {
+  background-color: var(--rubi-claro);
+}
+
+.faixa-areia {
+  background-color: var(--areia);
+  padding: 18px 0;
+}
+
+.passos-linha {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.passos-linha a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.centro {
+  text-align: center;
+}
+
+.selo {
+  display: inline-block;
+  background-color: var(--safira);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin-bottom: 16px;
+}
+
+.secao-titulo-grande {
+  font-size: 40px;
+  line-height: 1.15;
+  max-width: 520px;
+  margin: 0 auto 12px;
+}
+
+.secao-titulo-grande.esquerda {
+  margin: 0 0 12px;
+}
+
+.secao-texto {
+  font-size: 18px;
+  max-width: 460px;
+  margin: 0 auto 32px;
+}
+
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.beneficio {
+  background-color: white;
+  border-radius: 20px;
+  padding: 28px 20px;
+  box-shadow: 0 4px 16px rgba(20, 36, 74, 0.1);
+}
+
+.beneficio p {
+  margin: 0;
+}
+
+.beneficio-icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.icone-safira {
+  background-color: var(--safira);
+}
+
+.icone-rubi {
+  background-color: var(--rubi);
+}
+
+.parceiros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.parceiros-texto {
+  font-size: 19px;
+  margin: 0 0 24px;
+}
+
+.botao-contorno {
+  background-color: white;
+  color: var(--safira);
+  border: 2px solid var(--safira);
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 10px 22px;
+}
+
+.parceiros-grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.parceiro {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 66px;
+  background-color: #E9EAEE;
+  border-radius: 10px;
+  color: #8A8F9C;
+  overflow: hidden;
+}
+
+.verificado {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background-color: var(--safira);
+  color: white;
+  font-size: 11px;
+  padding: 2px 0;
+}
+
+.seja-parceira {
+  position: relative;
+  background: linear-gradient(90deg, #E0606F, #6F86D6);
+  border-radius: 20px;
+  padding: 44px 24px;
+  text-align: center;
+}
+
+.seja-parceira h2 {
+  color: white;
+  font-size: 34px;
+  max-width: 540px;
+  margin: 0 auto 20px;
+}
+
+.seja-parceira .botao-branco {
+  border: none;
+  background-color: white;
+  color: var(--safira);
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 12px 28px;
+}
+
+.seja-parceira-gema {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  width: 110px;
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .parceiros {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-titulo {
+    font-size: 36px;
+    white-space: normal;
+  }
+
+  .selecionadas,
+  .beneficios {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@600;700&display=swap");
+
+:root {
+  --safira: #1F4FD8;
+  --rubi: #D1144A;
+  --navy: #14244A;
+  --creme: #F8F3EA;
+  --safira-claro: #DCE6FB;
+  --rubi-claro: #F9DDE5;
+  --areia: #EFE4D2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--creme);
+  color: var(--navy);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+
+#root > div {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+#root > div > h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+#root > div > label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+form {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  box-shadow: 0 4px 16px rgba(20, 36, 74, 0.08);
+}
+
+form label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--areia);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--navy);
+  background-color: white;
+}
+
+#root > div > label select {
+  width: auto;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--safira);
+  border-color: var(--safira);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--rubi);
+  width: 18px;
+  height: 18px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: var(--safira);
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button[type="button"] {
+  background-color: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+#root > div ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+#root > div li {
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+  border-top: 6px solid var(--safira);
+  box-shadow: 0 4px 16px rgba(20, 36, 74, 0.08);
+}
+
+#root > div li:nth-child(even) {
+  border-top-color: var(--rubi);
+}
+
+#root > div li p {
+  margin: 4px 0;
+}
+
+#root > div li button {
+  background-color: var(--creme);
+  color: var(--navy);
+  padding: 6px 12px;
+  margin: 12px 8px 0 0;
+}
+
+#root > div li select {
+  width: auto;
+  margin-top: 12px;
+}
