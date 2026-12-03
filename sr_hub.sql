@@ -1,7 +1,8 @@
+CREATE DATABASE IF NOT EXISTS sr_hub;
 USE sr_hub;
 
 CREATE TABLE IF NOT EXISTS usuarias (
-	id INT PRIMARY KEY AUTO_INCREMENT,
+    id INT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(100) NOT NULL,
     email VARCHAR(100) NOT NULL UNIQUE,
     telefone VARCHAR(20),
@@ -12,10 +13,8 @@ CREATE TABLE IF NOT EXISTS usuarias (
     tem_computador BOOLEAN
 );
 
-DESCRIBE usuarias;
-
 CREATE TABLE IF NOT EXISTS vagas (
-	id INT PRIMARY KEY AUTO_INCREMENT,
+    id INT PRIMARY KEY AUTO_INCREMENT,
     titulo VARCHAR(100) NOT NULL,
     empresa VARCHAR(100),
     descricao TEXT NOT NULL,
@@ -24,14 +23,10 @@ CREATE TABLE IF NOT EXISTS vagas (
     carga_horaria_semanal INT NOT NULL,
     salario DECIMAL(10,2) NOT NULL,
     data_publicacao DATE NOT NULL
-    );
-    
-    DESCRIBE vagas;
-    
-    SHOW TABLES;
-    
-CREATE TABLE IF NOT EXISTS cursos(
-	id INT PRIMARY KEY AUTO_INCREMENT,
+);
+
+CREATE TABLE IF NOT EXISTS cursos (
+    id INT PRIMARY KEY AUTO_INCREMENT,
     titulo VARCHAR(100) NOT NULL,
     descricao TEXT NOT NULL,
     area VARCHAR(50) NOT NULL,
@@ -40,19 +35,16 @@ CREATE TABLE IF NOT EXISTS cursos(
     gratuito BOOLEAN NOT NULL,
     link VARCHAR(255),
     prazo_acesso_dias INT NULL
-    );
-    
-    SHOW TABLES;
-    
-CREATE TABLE IF NOT EXISTS candidaturas(
-	id INT PRIMARY KEY AUTO_INCREMENT,
+);
+
+CREATE TABLE IF NOT EXISTS candidaturas (
+    id INT PRIMARY KEY AUTO_INCREMENT,
     usuaria_id INT NOT NULL,
     vaga_id INT NOT NULL,
     data_candidatura DATE NOT NULL,
     status VARCHAR(20) NOT NULL,
     FOREIGN KEY (usuaria_id) REFERENCES usuarias(id),
-    FOREIGN KEY (vagas_id) REFERENCES vagas(id)
-    );
-    
-    
-    
+    FOREIGN KEY (vaga_id) REFERENCES vagas(id)
+);
+
+SHOW TABLES;
