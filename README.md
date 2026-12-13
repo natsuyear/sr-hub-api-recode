@@ -162,6 +162,5 @@ sr-hub-api-recode/
 
 ## 👩‍💻 Autora
 
-**Nathália Nishimuta**
-Design Engineer (em formação)
+**Projeto desenvolvido por Nathália Nishimuta no Transforma Futuros, da Recode (2026).**
 📧 nishimutanathalia@gmail.com
